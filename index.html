@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dipity Prakasha (@itsdeepyg) — Fashion, Beauty, Lifestyle & Tech UGC Creator</title>
-  <meta name="description" content="Official UGC Creator & Influencer Portfolio for Dipity Prakasha (@itsdeepyg). 4+ years of experience in Fashion, Beauty, Lifestyle & Tech based in Boise, Idaho, USA." />
+  <title>Dipity Prakasha (@itsdeepyg) — Fashion, Beauty, Lifestyle &amp; Tech UGC Creator</title>
+  <meta name="description" content="Official UGC Creator &amp; Influencer Portfolio for Dipity Prakasha (@itsdeepyg). Started in Mumbai in her early teens; 4+ years of global experience across Fashion, Beauty, Lifestyle &amp; Tech in Boise, Idaho, USA." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -52,13 +52,13 @@
     .marquee-track {
       display: flex;
       width: max-content;
-      animation: marqueeScroll 32s linear infinite;
+      animation: marqueeScroll 34s linear infinite;
     }
     .marquee-track:hover {
       animation-play-state: paused;
     }
 
-    /* Canva-Style 9:16 Phone Frame */
+    /* Canva-Style 9:16 Phone Frame for Instagram Embeds */
     .canva-phone-frame {
       position: relative;
       width: 100%;
@@ -94,9 +94,20 @@
       pointer-events: none;
     }
 
+    /* Crops Instagram's top header & bottom caption so the Reel fills the 9:16 phone cleanly */
+    .ig-embed-crop {
+      position: absolute;
+      top: -54px;
+      left: -2px;
+      width: calc(100% + 4px);
+      height: calc(100% + 145px);
+      border: 0;
+      z-index: 10;
+    }
+
     /* Glass Pill */
     .glass-pill {
-      background: rgba(250, 247, 242, 0.88);
+      background: rgba(250, 247, 242, 0.9);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border: 1px solid rgba(35, 29, 26, 0.08);
@@ -120,7 +131,7 @@
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-taupe">
         <a href="#reels" class="hover:text-terracotta transition">UGC Reels</a>
-        <a href="#about" class="hover:text-terracotta transition">About</a>
+        <a href="#about" class="hover:text-terracotta transition">My Journey</a>
         <a href="#collaborations" class="hover:text-terracotta transition">Collaborations</a>
         <a href="#packages" class="hover:text-terracotta transition">Packages</a>
       </nav>
@@ -140,26 +151,26 @@
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-blush/60 border border-terracotta/20 text-xs font-semibold text-terracottaDark">
           <span class="w-2 h-2 rounded-full bg-terracotta animate-pulse"></span>
-          <span>Available for Q4/Q1 Brand Campaigns • Boise, Idaho, USA</span>
+          <span>Available for US &amp; Global UGC Campaigns • Boise, Idaho, USA</span>
         </div>
 
-        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold leading-[1.12] tracking-tight text-espresso">
-          High-converting <span class="italic text-terracotta font-normal">UGC &amp; editorial storytelling</span> for beauty, fashion, lifestyle &amp; tech.
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold leading-[1.12] tracking-tight text-espresso">
+          Global influencer roots meet <span class="italic text-terracotta font-normal">high-converting US UGC</span> storytelling.
         </h1>
 
         <p class="text-base sm:text-lg text-taupe leading-relaxed max-w-2xl">
-          Hi, I’m <strong class="text-espresso font-semibold">Dipity Prakasha</strong> (<a href="https://www.instagram.com/itsdeepyg/" target="_blank" rel="noopener" class="text-terracotta font-semibold underline decoration-terracotta/40 hover:decoration-terracotta">@itsdeepyg</a>) — a US-based UGC creator and multi-niche influencer with <strong class="text-espresso font-semibold">4+ years of experience</strong> turning product formulas, apps, and everyday routines into scroll-stopping short-form video.
+          Hi, I’m <strong class="text-espresso font-semibold">Dipity Prakasha</strong> (<a href="https://www.instagram.com/itsdeepyg/" target="_blank" rel="noopener" class="text-terracotta font-semibold underline decoration-terracotta/40 hover:decoration-terracotta">@itsdeepyg</a>). I started my influencing and creator journey in <strong class="text-espresso font-semibold">Mumbai, India</strong> in my early teens—collaborating with leading Indian, US, and European brands including <strong class="text-espresso font-semibold">Maybelline New York, L’Oréal Paris, Revlon, and Swarovski</strong>. Now based in the US, I’m building my UGC portfolio after collaborating with <strong class="text-espresso font-semibold">Revive App</strong> (TikTok &amp; Instagram) and Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong>.
         </p>
 
         <!-- Key Stats Strip -->
         <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-1 max-w-xl">
           <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-espresso/10 shadow-sm">
             <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">4+ Yrs</p>
-            <p class="text-xs text-taupe mt-0.5 font-medium">Creator &amp; UGC Exp.</p>
+            <p class="text-xs text-taupe mt-0.5 font-medium">Mumbai to US Creator</p>
           </div>
           <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-espresso/10 shadow-sm">
-            <p class="font-serif text-2xl sm:text-3xl font-bold text-terracotta">4 Niches</p>
-            <p class="text-xs text-taupe mt-0.5 font-medium">Beauty • Fashion • Tech</p>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-terracotta">3 Langs</p>
+            <p class="text-xs text-taupe mt-0.5 font-medium">EN • ES • Basic FR</p>
           </div>
           <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-espresso/10 shadow-sm">
             <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">USA</p>
@@ -172,7 +183,7 @@
           <a href="#reels" class="px-6 py-3.5 rounded-full bg-terracotta text-white font-semibold text-sm hover:bg-terracottaDark transition shadow-md shadow-terracotta/20">
             Watch Featured Reels
           </a>
-          <button onclick="copyText('itsdeepyg@gmail.com', 'Email copied!')" class="px-4 py-3.5 rounded-full bg-white border border-espresso/15 text-espresso font-semibold text-xs sm:text-sm hover:border-terracotta transition flex items-center gap-2">
+          <button type="button" onclick="copyText('itsdeepyg@gmail.com', 'Email copied!')" class="px-4 py-3.5 rounded-full bg-white border border-espresso/15 text-espresso font-semibold text-xs sm:text-sm hover:border-terracotta transition flex items-center gap-2">
             <span>itsdeepyg@gmail.com</span>
             <span class="text-[11px] px-2 py-0.5 rounded-full bg-sand text-taupe">Copy</span>
           </button>
@@ -187,11 +198,14 @@
         <div class="relative mx-auto max-w-sm lg:max-w-none">
           <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-sand border-4 border-white shadow-2xl relative">
             <img
+              id="imgHero"
+              data-base="1000031879"
+              data-exts="png,PNG,jpg,JPG,jpeg"
               src="1000031879.png"
-              alt="Dipity Prakasha — Fashion, Beauty, Lifestyle & Tech Creator"
+              alt="Dipity Prakasha — Fashion, Beauty, Lifestyle &amp; Tech Creator"
               class="w-full h-full object-cover object-top"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-transparent"></div>
             <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
               <div>
                 <p class="font-serif text-xl font-semibold leading-tight">Dipity Prakasha</p>
@@ -209,8 +223,8 @@
               🌿
             </div>
             <div>
-              <p class="text-xs font-bold text-espresso">Botanical &amp; Ingredient Savvy</p>
-              <p class="text-[11px] text-taupe">College Botany Student • St. Louis Convent Alumna</p>
+              <p class="text-xs font-bold text-espresso">Native/Bilingual English + Spanish</p>
+              <p class="text-[11px] text-taupe">UK-based St. Louis Convent • College Botany</p>
             </div>
           </div>
         </div>
@@ -222,45 +236,49 @@
   <section id="collaborations" class="py-8 bg-sand/70 border-y border-espresso/10 overflow-hidden">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 mb-4 flex flex-wrap items-center justify-between gap-2">
       <p class="text-xs font-bold uppercase tracking-[0.18em] text-taupe">
-        Trusted by Global Beauty, Tech &amp; Entertainment Names
+        Indian, US &amp; European Brand Collaborations
       </p>
-      <span class="text-xs font-medium text-terracottaDark">4+ Years of Sponsored &amp; Organic Campaigns</span>
+      <span class="text-xs font-medium text-terracottaDark">Beauty • Fashion • Tech Apps • Music Releases</span>
     </div>
 
     <div class="relative w-full overflow-hidden">
       <div class="marquee-track items-center gap-8 sm:gap-12 py-2">
         <!-- Set 1 -->
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
+        <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">L’ORÉAL PARIS</span>
+        <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVLON</span>
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">SWAROVSKI</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVIVE APP (US TIKTOK &amp; IG)</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVIVE APP (USA)</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">XTDADON (CANADIAN SINGER)</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">CANADIAN POP ARTIST COLLAB</span>
-        <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">BOTANICAL SKINCARE &amp; HAIRCARE</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">TOP INDIAN BEAUTY &amp; FASHION BRANDS</span>
         <span class="text-terracotta">✦</span>
 
-        <!-- Set 2 (Duplicate for seamless loop) -->
+        <!-- Set 2 -->
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
+        <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">L’ORÉAL PARIS</span>
+        <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVLON</span>
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">SWAROVSKI</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVIVE APP (US TIKTOK &amp; IG)</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">REVIVE APP (USA)</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">XTDADON (CANADIAN SINGER)</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">CANADIAN POP ARTIST COLLAB</span>
-        <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">BOTANICAL SKINCARE &amp; HAIRCARE</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">TOP INDIAN BEAUTY &amp; FASHION BRANDS</span>
         <span class="text-terracotta">✦</span>
       </div>
     </div>
   </section>
 
-  <!-- Canva-Style 3-Reel Video Showcase -->
+  <!-- Canva-Style 3-Reel Instagram Embed Showcase -->
   <section id="reels" class="py-16 sm:py-20 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
@@ -271,7 +289,7 @@
           </h2>
         </div>
         <p class="text-sm text-taupe max-w-md">
-          Autoplaying vertical UGC demos engineered with strong 2-second visual hooks, tactile texture shots, and clear product benefits. Tap any frame to pause or unmute.
+          Live embedded Instagram Reels inside sleek 9:16 frames. Click play on any frame below or open directly on Instagram.
         </p>
       </div>
 
@@ -282,55 +300,37 @@
         <article class="flex flex-col">
           <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
             <div class="canva-notch"></div>
-            <div class="canva-phone-screen group">
-              <video
-                id="reelVideo1"
-                src="thestylishflame-20241023-0001.mp4"
-                poster="4611.jpg"
-                class="w-full h-full object-cover cursor-pointer"
-                autoplay
-                muted
-                loop
-                playsinline
-                onclick="togglePlay('reelVideo1', 'playBadge1')"
-              ></video>
-
-              <!-- Top Tag -->
-              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
-                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
-                  01 • Haircare &amp; Formula
-                </span>
-                <span id="playBadge1" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
-                  Playing
-                </span>
-              </div>
-
-              <!-- Bottom Controls Overlay -->
-              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2">
-                <div class="text-white">
-                  <p class="text-xs font-bold leading-snug">L’Oréal Hyaluron Moisture</p>
-                  <p class="text-[11px] text-white/80">72H Moisture Sealing Conditioner</p>
-                </div>
-                <button
-                  type="button"
-                  onclick="toggleMute('reelVideo1', this)"
-                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
-                >
-                  🔇 Unmute
-                </button>
-              </div>
+            <div class="canva-phone-screen">
+              <!-- Fallback Poster Background -->
+              <img
+                data-base="4611"
+                data-exts="jpg,JPG,jpeg,png,PNG"
+                src="4611.jpg"
+                alt="Featured Reel 01"
+                class="w-full h-full object-cover opacity-40"
+              />
+              <!-- Official Instagram Reel Embed -->
+              <iframe
+                class="ig-embed-crop"
+                src="https://www.instagram.com/reel/CY8oq3BBxXd/embed/"
+                title="Dipity Prakasha Instagram Reel 1"
+                allowtransparency="true"
+                allowfullscreen="true"
+                scrolling="no"
+                loading="lazy"
+              ></iframe>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Product Breakdown &amp; Benefits</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">01 • Beauty &amp; Styling Reel</h3>
               <a href="https://www.instagram.com/reel/CY8oq3BBxXd/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                IG Reel ↗
+                Open on IG ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Front-to-back packaging reveal highlighting hyaluronic hydration claims, key benefits, and usage directions for beauty shoppers.
+              Editorial beauty and styling showcase engineered with strong visual pacing and organic brand storytelling.
             </p>
           </div>
         </article>
@@ -339,55 +339,37 @@
         <article class="flex flex-col">
           <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
             <div class="canva-notch"></div>
-            <div class="canva-phone-screen group">
-              <video
-                id="reelVideo2"
-                src="thestylishflame-20241024-0001.mp4"
-                poster="4677.jpg"
-                class="w-full h-full object-cover cursor-pointer"
-                autoplay
-                muted
-                loop
-                playsinline
-                onclick="togglePlay('reelVideo2', 'playBadge2')"
-              ></video>
-
-              <!-- Top Tag -->
-              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
-                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
-                  02 • Hero Hook Shot
-                </span>
-                <span id="playBadge2" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
-                  Playing
-                </span>
-              </div>
-
-              <!-- Bottom Controls Overlay -->
-              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2">
-                <div class="text-white">
-                  <p class="text-xs font-bold leading-snug">Hydra Filling Night Cream</p>
-                  <p class="text-[11px] text-white/80">4X More Hydration • Leave-In</p>
-                </div>
-                <button
-                  type="button"
-                  onclick="toggleMute('reelVideo2', this)"
-                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
-                >
-                  🔇 Unmute
-                </button>
-              </div>
+            <div class="canva-phone-screen">
+              <!-- Fallback Poster Background -->
+              <img
+                data-base="4677"
+                data-exts="jpg,JPG,jpeg,png,PNG"
+                src="4677.jpg"
+                alt="Featured Reel 02"
+                class="w-full h-full object-cover opacity-40"
+              />
+              <!-- Official Instagram Reel Embed -->
+              <iframe
+                class="ig-embed-crop"
+                src="https://www.instagram.com/reel/CYb_rM2hkMs/embed/"
+                title="Dipity Prakasha Instagram Reel 2"
+                allowtransparency="true"
+                allowfullscreen="true"
+                scrolling="no"
+                loading="lazy"
+              ></iframe>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Close-Up Hero Product Hook</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">02 • Fashion &amp; Lifestyle Hook</h3>
               <a href="https://www.instagram.com/reel/CYb_rM2hkMs/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                IG Reel ↗
+                Open on IG ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Crisp natural-light handheld framing engineered for paid social ads and organic discovery feeds.
+              Crisp natural-light framing and expressive on-camera presence tailored for paid social ads and organic discovery.
             </p>
           </div>
         </article>
@@ -396,55 +378,37 @@
         <article class="flex flex-col">
           <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
             <div class="canva-notch"></div>
-            <div class="canva-phone-screen group">
-              <video
-                id="reelVideo3"
-                src="thestylishflame-20241024-0002.mp4"
-                poster="1000031879.png"
-                class="w-full h-full object-cover cursor-pointer"
-                autoplay
-                muted
-                loop
-                playsinline
-                onclick="togglePlay('reelVideo3', 'playBadge3')"
-              ></video>
-
-              <!-- Top Tag -->
-              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
-                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
-                  03 • ASMR Texture Demo
-                </span>
-                <span id="playBadge3" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
-                  Playing
-                </span>
-              </div>
-
-              <!-- Bottom Controls Overlay -->
-              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2">
-                <div class="text-white">
-                  <p class="text-xs font-bold leading-snug">In-Hand Texture &amp; Pour</p>
-                  <p class="text-[11px] text-white/80">Lightweight Non-Greasy Demo</p>
-                </div>
-                <button
-                  type="button"
-                  onclick="toggleMute('reelVideo3', this)"
-                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
-                >
-                  🔇 Unmute
-                </button>
-              </div>
+            <div class="canva-phone-screen">
+              <!-- Fallback Poster Background -->
+              <img
+                data-base="1000031879"
+                data-exts="png,PNG,jpg,JPG,jpeg"
+                src="1000031879.png"
+                alt="Featured Reel 03"
+                class="w-full h-full object-cover opacity-40"
+              />
+              <!-- Official Instagram Reel Embed -->
+              <iframe
+                class="ig-embed-crop"
+                src="https://www.instagram.com/reel/CU91Wazo9oj/embed/"
+                title="Dipity Prakasha Instagram Reel 3"
+                allowtransparency="true"
+                allowfullscreen="true"
+                scrolling="no"
+                loading="lazy"
+              ></iframe>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Tactile Swatch &amp; Formula Pour</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">03 • Product &amp; Brand Feature</h3>
               <a href="https://www.instagram.com/reel/CU91Wazo9oj/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                IG Reel ↗
+                Open on IG ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Satisfying texture demonstration showing real product consistency, absorption, and zero-weigh-down finish.
+              Engaging vertical campaign piece highlighting aesthetic presentation, audience retention, and brand alignment.
             </p>
           </div>
         </article>
@@ -461,6 +425,9 @@
         <div class="space-y-3">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
+              id="imgBeauty"
+              data-base="4611"
+              data-exts="jpg,JPG,jpeg,png,PNG"
               src="4611.jpg"
               alt="Dipity Prakasha Beauty and Cosmetics UGC Showcase"
               class="w-full h-full object-cover object-center hover:scale-105 transition duration-500"
@@ -475,6 +442,9 @@
         <div class="space-y-3 sm:mt-8">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
+              id="imgFashion"
+              data-base="4677"
+              data-exts="jpg,JPG,jpeg,png,PNG"
               src="4677.jpg"
               alt="Dipity Prakasha Fashion and Lifestyle Editorial"
               class="w-full h-full object-cover object-top hover:scale-105 transition duration-500"
@@ -488,29 +458,33 @@
       </div>
 
       <!-- Bio & Credentials -->
-      <div class="lg:col-span-6 space-y-6">
-        <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block">About Dipity Prakasha</span>
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block">My Creator Journey</span>
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso leading-tight">
-          Where scientific curiosity meets effortless on-camera warmth.
+          From early-teen creator in Mumbai to cross-cultural US UGC storyteller.
         </h2>
 
         <p class="text-sm sm:text-base text-taupe leading-relaxed">
-          An alumna of <strong class="text-espresso font-semibold">St. Louis Convent</strong> and currently pursuing her college degree in <strong class="text-espresso font-semibold">Botany</strong>, Dipity brings an authentic, detail-oriented eye to every campaign. Her background in plant science gives her a natural edge when explaining clean skincare actives, haircare formulations, and wellness products in plain, relatable language.
+          I started my influencing and content creation journey in <strong class="text-espresso font-semibold">Mumbai, India</strong> when I was in my early teens. Since then, alongside top Indian brands, I have collaborated with leading US and European international brands including <strong class="text-espresso font-semibold">Maybelline New York, L’Oréal Paris, Revlon, and Swarovski</strong>.
         </p>
 
         <p class="text-sm sm:text-base text-taupe leading-relaxed">
-          Over the past <strong class="text-espresso font-semibold">4+ years</strong>, she has partnered with iconic global houses like <strong class="text-espresso font-semibold">Swarovski</strong>, <strong class="text-espresso font-semibold">L’Oréal</strong>, and <strong class="text-espresso font-semibold">Maybelline New York</strong>, alongside US tech innovators like the <strong class="text-espresso font-semibold">Revive app</strong> and international music talent including a <strong class="text-espresso font-semibold">Canadian pop singer</strong>.
+          After moving to the <strong class="text-espresso font-semibold">United States</strong>, I collaborated with the <strong class="text-espresso font-semibold">Revive App</strong> across TikTok and Instagram and partnered with Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong> for his new music release—and I am now actively building my US UGC portfolio.
+        </p>
+
+        <p class="text-sm sm:text-base text-taupe leading-relaxed">
+          I have <strong class="text-espresso font-semibold">native/bilingual fluency in English</strong> owing to my education at the UK-based <strong class="text-espresso font-semibold">St. Louis Convent</strong>, alongside <strong class="text-espresso font-semibold">conversational fluency in Spanish</strong>, <strong class="text-espresso font-semibold">basic French</strong>, and my current college studies in <strong class="text-espresso font-semibold">Botany</strong>.
         </p>
 
         <!-- Highlight Grid -->
         <div class="grid sm:grid-cols-2 gap-3.5 pt-2">
           <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
-            <p class="text-xs font-bold text-espresso uppercase tracking-wider">Notable Collaborations</p>
-            <p class="text-xs text-taupe mt-1 leading-relaxed">Swarovski, L’Oréal, Maybelline New York, Revive (US App) &amp; Canadian Pop Singer campaign.</p>
+            <p class="text-xs font-bold text-espresso uppercase tracking-wider">Education &amp; Languages</p>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">UK-based St. Louis Convent • College Botany Major • Native/Bilingual English, Conversational Spanish &amp; Basic French.</p>
           </div>
           <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
-            <p class="text-xs font-bold text-espresso uppercase tracking-wider">US Logistics &amp; Turnaround</p>
-            <p class="text-xs text-taupe mt-1 leading-relaxed">Based in Boise, Idaho (USA) for fast domestic product shipping and 3–5 business day delivery.</p>
+            <p class="text-xs font-bold text-espresso uppercase tracking-wider">US Shipping &amp; Turnaround</p>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Based in Boise, Idaho (USA) for fast domestic product delivery and 3–5 business day UGC turnaround.</p>
           </div>
         </div>
       </div>
@@ -524,7 +498,7 @@
         <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Brand Partnerships</span>
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">UGC &amp; Sponsored Packages</h2>
         <p class="text-sm text-taupe mt-2">
-          Customizable vertical video concepts filmed in 4K at 60fps with crisp audio, organic hooks, and optional paid usage rights.
+          Customizable vertical video concepts filmed in 4K at 60fps in English or conversational Spanish with organic hooks and optional paid usage rights.
         </p>
       </div>
 
@@ -713,29 +687,6 @@
       });
     }
 
-    function togglePlay(videoId, badgeId) {
-      const video = document.getElementById(videoId);
-      const badge = document.getElementById(badgeId);
-      if (!video) return;
-      if (video.paused) {
-        video.play();
-        if (badge) badge.textContent = 'Playing';
-      } else {
-        video.pause();
-        if (badge) badge.textContent = 'Paused';
-      }
-    }
-
-    function toggleMute(videoId, btn) {
-      const video = document.getElementById(videoId);
-      if (!video) return;
-      video.muted = !video.muted;
-      if (!video.muted && video.paused) {
-        video.play();
-      }
-      btn.textContent = video.muted ? '🔇 Unmute' : '🔊 Sound On';
-    }
-
     function prefillPackage(pkg) {
       const select = document.getElementById('packageSelect');
       if (select) select.value = pkg;
@@ -761,6 +712,34 @@
       window.location.href = `mailto:itsdeepyg@gmail.com?subject=${subject}&body=${body}`;
       showToast('Opening email draft to itsdeepyg@gmail.com...');
     }
+
+    // Automatic case-insensitive & subfolder fallback for the 3 photos
+    function attachFallbackResolver(el) {
+      const base = el.getAttribute('data-base');
+      const exts = (el.getAttribute('data-exts') || '').split(',').filter(Boolean);
+      if (!base || !exts.length) return;
+
+      const prefixes = ['', 'images/', 'assets/', 'media/'];
+      const candidates = [];
+      prefixes.forEach((p) => {
+        exts.forEach((ext) => {
+          candidates.push(`${p}${base}.${ext}`);
+        });
+      });
+
+      let attempt = 1;
+      el.addEventListener('error', function handleErr() {
+        if (attempt < candidates.length) {
+          el.src = candidates[attempt++];
+        } else {
+          el.removeEventListener('error', handleErr);
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('img[data-base]').forEach(attachFallbackResolver);
+    });
   </script>
 </body>
 </html>
