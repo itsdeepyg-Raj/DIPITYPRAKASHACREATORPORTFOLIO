@@ -58,8 +58,8 @@
       animation-play-state: paused;
     }
 
-    /* Canva-Style 9:16 Phone Frame for Instagram Embeds */
-    .canva-phone-frame {
+    /* Vertical Reel Phone Frame */
+    .reel-phone-frame {
       position: relative;
       width: 100%;
       aspect-ratio: 9 / 16;
@@ -69,11 +69,11 @@
       box-shadow: 0 24px 50px -12px rgba(35, 29, 26, 0.25), 0 0 0 1px rgba(35, 29, 26, 0.08);
       transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
     }
-    .canva-phone-frame:hover {
+    .reel-phone-frame:hover {
       transform: translateY(-6px);
       box-shadow: 0 32px 60px -12px rgba(200, 109, 81, 0.26), 0 0 0 1px rgba(200, 109, 81, 0.2);
     }
-    .canva-phone-screen {
+    .reel-phone-screen {
       position: relative;
       width: 100%;
       height: 100%;
@@ -81,7 +81,7 @@
       overflow: hidden;
       background: #1C1816;
     }
-    .canva-notch {
+    .reel-notch {
       position: absolute;
       top: 10px;
       left: 50%;
@@ -92,17 +92,6 @@
       border-radius: 999px;
       z-index: 20;
       pointer-events: none;
-    }
-
-    /* Crops Instagram's top header & bottom caption so the Reel fills the 9:16 phone cleanly */
-    .ig-embed-crop {
-      position: absolute;
-      top: -54px;
-      left: -2px;
-      width: calc(100% + 4px);
-      height: calc(100% + 145px);
-      border: 0;
-      z-index: 10;
     }
 
     /* Glass Pill */
@@ -278,18 +267,18 @@
     </div>
   </section>
 
-  <!-- Canva-Style 3-Reel Instagram Embed Showcase -->
+  <!-- Vertical Brand & Product Video Showcase (Plays Inline Inside Web App) -->
   <section id="reels" class="py-16 sm:py-20 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
         <div>
-          <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Canva-Style 9:16 Video Showcase</span>
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Vertical UGC Video Portfolio</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
             Featured Brand &amp; Product Reels
           </h2>
         </div>
         <p class="text-sm text-taupe max-w-md">
-          Live embedded Instagram Reels inside sleek 9:16 frames. Click play on any frame below or open directly on Instagram.
+          Direct-response product demos engineered with strong 2-second visual hooks, tactile texture shots, and clear product benefits. Tap any video to pause or unmute.
         </p>
       </div>
 
@@ -298,117 +287,165 @@
 
         <!-- REEL 01 -->
         <article class="flex flex-col">
-          <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
-            <div class="canva-notch"></div>
-            <div class="canva-phone-screen">
-              <!-- Fallback Poster Background -->
-              <img
-                data-base="4611"
-                data-exts="jpg,JPG,jpeg,png,PNG"
-                src="4611.jpg"
-                alt="Featured Reel 01"
-                class="w-full h-full object-cover opacity-40"
-              />
-              <!-- Official Instagram Reel Embed -->
-              <iframe
-                class="ig-embed-crop"
-                src="https://www.instagram.com/reel/CY8oq3BBxXd/embed/"
-                title="Dipity Prakasha Instagram Reel 1"
-                allowtransparency="true"
-                allowfullscreen="true"
-                scrolling="no"
-                loading="lazy"
-              ></iframe>
+          <div class="reel-phone-frame mx-auto max-w-[310px] w-full">
+            <div class="reel-notch"></div>
+            <div class="reel-phone-screen group">
+              <video
+                id="reelVideo1"
+                data-base="thestylishflame-20241023-0001"
+                data-exts="mp4,MP4,mov,MOV"
+                src="thestylishflame-20241023-0001.mp4"
+                poster="4611.jpg"
+                class="w-full h-full object-cover cursor-pointer"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="auto"
+                onclick="togglePlay('reelVideo1', 'playBadge1')"
+              ></video>
+
+              <!-- Top Tag -->
+              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
+                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
+                  01 • Haircare &amp; Formula
+                </span>
+                <span id="playBadge1" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
+                  Playing
+                </span>
+              </div>
+
+              <!-- Bottom Controls Overlay -->
+              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2 z-10">
+                <div class="text-white">
+                  <p class="text-xs font-bold leading-snug">L’Oréal Paris Hyaluron</p>
+                  <p class="text-[11px] text-white/80">72H Moisture Sealing Conditioner</p>
+                </div>
+                <button
+                  type="button"
+                  onclick="toggleMute('reelVideo1', this)"
+                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
+                >
+                  🔇 Unmute
+                </button>
+              </div>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
-            <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">01 • Beauty &amp; Styling Reel</h3>
-              <a href="https://www.instagram.com/reel/CY8oq3BBxXd/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                Open on IG ↗
-              </a>
-            </div>
+            <h3 class="font-serif text-lg font-semibold text-espresso">Product Breakdown &amp; Benefits</h3>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Editorial beauty and styling showcase engineered with strong visual pacing and organic brand storytelling.
+              Front-to-back packaging reveal highlighting hyaluronic hydration claims, key benefits, and usage directions for beauty shoppers.
             </p>
           </div>
         </article>
 
         <!-- REEL 02 -->
         <article class="flex flex-col">
-          <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
-            <div class="canva-notch"></div>
-            <div class="canva-phone-screen">
-              <!-- Fallback Poster Background -->
-              <img
-                data-base="4677"
-                data-exts="jpg,JPG,jpeg,png,PNG"
-                src="4677.jpg"
-                alt="Featured Reel 02"
-                class="w-full h-full object-cover opacity-40"
-              />
-              <!-- Official Instagram Reel Embed -->
-              <iframe
-                class="ig-embed-crop"
-                src="https://www.instagram.com/reel/CYb_rM2hkMs/embed/"
-                title="Dipity Prakasha Instagram Reel 2"
-                allowtransparency="true"
-                allowfullscreen="true"
-                scrolling="no"
-                loading="lazy"
-              ></iframe>
+          <div class="reel-phone-frame mx-auto max-w-[310px] w-full">
+            <div class="reel-notch"></div>
+            <div class="reel-phone-screen group">
+              <video
+                id="reelVideo2"
+                data-base="thestylishflame-20241024-0001"
+                data-exts="mp4,MP4,mov,MOV"
+                src="thestylishflame-20241024-0001.mp4"
+                poster="4677.jpg"
+                class="w-full h-full object-cover cursor-pointer"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="auto"
+                onclick="togglePlay('reelVideo2', 'playBadge2')"
+              ></video>
+
+              <!-- Top Tag -->
+              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
+                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
+                  02 • Hero Hook Shot
+                </span>
+                <span id="playBadge2" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
+                  Playing
+                </span>
+              </div>
+
+              <!-- Bottom Controls Overlay -->
+              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2 z-10">
+                <div class="text-white">
+                  <p class="text-xs font-bold leading-snug">Hydra Filling Night Cream</p>
+                  <p class="text-[11px] text-white/80">4X More Hydration • Leave-In</p>
+                </div>
+                <button
+                  type="button"
+                  onclick="toggleMute('reelVideo2', this)"
+                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
+                >
+                  🔇 Unmute
+                </button>
+              </div>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
-            <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">02 • Fashion &amp; Lifestyle Hook</h3>
-              <a href="https://www.instagram.com/reel/CYb_rM2hkMs/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                Open on IG ↗
-              </a>
-            </div>
+            <h3 class="font-serif text-lg font-semibold text-espresso">Close-Up Hero Product Hook</h3>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Crisp natural-light framing and expressive on-camera presence tailored for paid social ads and organic discovery.
+              Crisp natural-light handheld framing engineered for paid social ads and organic discovery feeds.
             </p>
           </div>
         </article>
 
         <!-- REEL 03 -->
         <article class="flex flex-col">
-          <div class="canva-phone-frame mx-auto max-w-[310px] w-full">
-            <div class="canva-notch"></div>
-            <div class="canva-phone-screen">
-              <!-- Fallback Poster Background -->
-              <img
-                data-base="1000031879"
-                data-exts="png,PNG,jpg,JPG,jpeg"
-                src="1000031879.png"
-                alt="Featured Reel 03"
-                class="w-full h-full object-cover opacity-40"
-              />
-              <!-- Official Instagram Reel Embed -->
-              <iframe
-                class="ig-embed-crop"
-                src="https://www.instagram.com/reel/CU91Wazo9oj/embed/"
-                title="Dipity Prakasha Instagram Reel 3"
-                allowtransparency="true"
-                allowfullscreen="true"
-                scrolling="no"
-                loading="lazy"
-              ></iframe>
+          <div class="reel-phone-frame mx-auto max-w-[310px] w-full">
+            <div class="reel-notch"></div>
+            <div class="reel-phone-screen group">
+              <video
+                id="reelVideo3"
+                data-base="thestylishflame-20241024-0002"
+                data-exts="mp4,MP4,mov,MOV"
+                src="thestylishflame-20241024-0002.mp4"
+                poster="1000031879.png"
+                class="w-full h-full object-cover cursor-pointer"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="auto"
+                onclick="togglePlay('reelVideo3', 'playBadge3')"
+              ></video>
+
+              <!-- Top Tag -->
+              <div class="absolute top-9 left-3.5 right-3.5 flex items-center justify-between z-10 pointer-events-none">
+                <span class="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-semibold">
+                  03 • ASMR Texture Demo
+                </span>
+                <span id="playBadge3" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[10px] font-bold uppercase tracking-wider">
+                  Playing
+                </span>
+              </div>
+
+              <!-- Bottom Controls Overlay -->
+              <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex items-end justify-between gap-2 z-10">
+                <div class="text-white">
+                  <p class="text-xs font-bold leading-snug">In-Hand Texture &amp; Pour</p>
+                  <p class="text-[11px] text-white/80">Lightweight Non-Greasy Demo</p>
+                </div>
+                <button
+                  type="button"
+                  onclick="toggleMute('reelVideo3', this)"
+                  class="px-3 py-1.5 rounded-full bg-white/20 hover:bg-white/35 backdrop-blur-md text-white text-[11px] font-semibold border border-white/25 transition shrink-0"
+                >
+                  🔇 Unmute
+                </button>
+              </div>
             </div>
           </div>
 
           <div class="mt-5 px-1 max-w-[310px] mx-auto w-full">
-            <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">03 • Product &amp; Brand Feature</h3>
-              <a href="https://www.instagram.com/reel/CU91Wazo9oj/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
-                Open on IG ↗
-              </a>
-            </div>
+            <h3 class="font-serif text-lg font-semibold text-espresso">Tactile Swatch &amp; Formula Pour</h3>
             <p class="text-xs text-taupe mt-1.5 leading-relaxed">
-              Engaging vertical campaign piece highlighting aesthetic presentation, audience retention, and brand alignment.
+              Satisfying texture demonstration showing real product consistency, absorption, and zero-weigh-down finish.
             </p>
           </div>
         </article>
@@ -510,7 +547,7 @@
             <h3 class="font-serif text-2xl font-semibold text-espresso mt-4">1 Hero UGC Video</h3>
             <p class="text-xs text-taupe mt-1">Ideal for testing creative hooks on TikTok, Reels &amp; Shorts.</p>
             <ul class="mt-6 space-y-2.5 text-sm text-espresso/90">
-              <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> 15–45 sec edited 9:16 vertical video</li>
+              <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> 15–45 sec edited vertical video</li>
               <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> Custom scriptwriting &amp; 2 hook variations</li>
               <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> Native text captions + voiceover / ASMR</li>
               <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> 1 complimentary revision round</li>
@@ -687,6 +724,29 @@
       });
     }
 
+    function togglePlay(videoId, badgeId) {
+      const video = document.getElementById(videoId);
+      const badge = document.getElementById(badgeId);
+      if (!video) return;
+      if (video.paused) {
+        video.play();
+        if (badge) badge.textContent = 'Playing';
+      } else {
+        video.pause();
+        if (badge) badge.textContent = 'Paused';
+      }
+    }
+
+    function toggleMute(videoId, btn) {
+      const video = document.getElementById(videoId);
+      if (!video) return;
+      video.muted = !video.muted;
+      if (!video.muted && video.paused) {
+        video.play();
+      }
+      btn.textContent = video.muted ? '🔇 Unmute' : '🔊 Sound On';
+    }
+
     function prefillPackage(pkg) {
       const select = document.getElementById('packageSelect');
       if (select) select.value = pkg;
@@ -713,7 +773,7 @@
       showToast('Opening email draft to itsdeepyg@gmail.com...');
     }
 
-    // Automatic case-insensitive & subfolder fallback for the 3 photos
+    // Automatic case-insensitive & subfolder fallback for GitHub/Vercel deployments
     function attachFallbackResolver(el) {
       const base = el.getAttribute('data-base');
       const exts = (el.getAttribute('data-exts') || '').split(',').filter(Boolean);
@@ -731,6 +791,9 @@
       el.addEventListener('error', function handleErr() {
         if (attempt < candidates.length) {
           el.src = candidates[attempt++];
+          if (el.tagName === 'VIDEO') {
+            el.load();
+          }
         } else {
           el.removeEventListener('error', handleErr);
         }
@@ -738,7 +801,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('img[data-base]').forEach(attachFallbackResolver);
+      document.querySelectorAll('img[data-base], video[data-base]').forEach(attachFallbackResolver);
     });
   </script>
 </body>
