@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dipity Prakasha (@itsdeepyg) — Fashion, Beauty, Lifestyle &amp; Tech UGC Creator</title>
-  <meta name="description" content="Official UGC Creator &amp; Influencer Portfolio for Dipity Prakasha (@itsdeepyg). Started in Mumbai in her early teens; 4+ years of global experience across Fashion, Beauty, Lifestyle &amp; Tech in Boise, Idaho, USA." />
+  <meta name="description" content="Official UGC Creator &amp; Influencer Portfolio for Dipity Prakasha (@itsdeepyg). Global audience across UAE, Gulf Countries, USA (Chicago), UK, France, Spain, Germany &amp; Netherlands." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,23 +58,27 @@
       animation-play-state: paused;
     }
 
-    /* Clean Official Instagram Embed Card */
-    .ig-embed-wrapper {
+    /* Clickable Vertical Thumbnail Card */
+    .reel-thumb-card {
+      position: relative;
+      display: block;
       width: 100%;
-      max-width: 340px;
-      margin: 0 auto;
-      border-radius: 1.5rem;
+      aspect-ratio: 9 / 16;
+      border-radius: 1.75rem;
       overflow: hidden;
-      background: #FFFFFF;
-      border: 1px solid rgba(35, 29, 26, 0.1);
-      box-shadow: 0 20px 45px -15px rgba(35, 29, 26, 0.14);
+      background: #1C1816;
+      box-shadow: 0 22px 45px -12px rgba(35, 29, 26, 0.22);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
     }
-    .ig-embed-wrapper iframe.instagram-media {
-      margin: 0 auto !important;
-      width: 100% !important;
-      min-width: 100% !important;
-      border: none !important;
-      box-shadow: none !important;
+    .reel-thumb-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 30px 55px -12px rgba(200, 109, 81, 0.3);
+    }
+    .reel-thumb-card img {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reel-thumb-card:hover img {
+      transform: scale(1.05);
     }
 
     /* Glass Pill */
@@ -102,9 +106,9 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-taupe">
-        <a href="#reels" class="hover:text-terracotta transition">UGC Reels</a>
+        <a href="#reels" class="hover:text-terracotta transition">Featured Reels</a>
+        <a href="#audience" class="hover:text-terracotta transition">Global Audience</a>
         <a href="#about" class="hover:text-terracotta transition">My Journey</a>
-        <a href="#collaborations" class="hover:text-terracotta transition">Collaborations</a>
         <a href="#packages" class="hover:text-terracotta transition">Packages</a>
       </nav>
 
@@ -123,7 +127,7 @@
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-blush/60 border border-terracotta/20 text-xs font-semibold text-terracottaDark">
           <span class="w-2 h-2 rounded-full bg-terracotta animate-pulse"></span>
-          <span>Available for US &amp; Global UGC Campaigns • Boise, Idaho, USA</span>
+          <span>Available for US, GCC &amp; European Campaigns • Boise, Idaho, USA</span>
         </div>
 
         <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold leading-[1.12] tracking-tight text-espresso">
@@ -141,19 +145,19 @@
             <p class="text-xs text-taupe mt-0.5 font-medium">Mumbai to US Creator</p>
           </div>
           <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-espresso/10 shadow-sm">
-            <p class="font-serif text-2xl sm:text-3xl font-bold text-terracotta">3 Langs</p>
-            <p class="text-xs text-taupe mt-0.5 font-medium">EN • ES • Basic FR</p>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-terracotta">GCC + US</p>
+            <p class="text-xs text-taupe mt-0.5 font-medium">UAE, Chicago, UK &amp; EU</p>
           </div>
           <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-espresso/10 shadow-sm">
-            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">USA</p>
-            <p class="text-xs text-taupe mt-0.5 font-medium">Boise, ID Shipping</p>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">3 Langs</p>
+            <p class="text-xs text-taupe mt-0.5 font-medium">EN • ES • Basic FR</p>
           </div>
         </div>
 
         <!-- Direct Contact & CTA Bar -->
         <div class="flex flex-wrap items-center gap-3 pt-2">
           <a href="#reels" class="px-6 py-3.5 rounded-full bg-terracotta text-white font-semibold text-sm hover:bg-terracottaDark transition shadow-md shadow-terracotta/20">
-            Watch Featured Reels
+            Explore Featured Reels
           </a>
           <button type="button" onclick="copyText('itsdeepyg@gmail.com', 'Email copied!')" class="px-4 py-3.5 rounded-full bg-white border border-espresso/15 text-espresso font-semibold text-xs sm:text-sm hover:border-terracotta transition flex items-center gap-2">
             <span>itsdeepyg@gmail.com</span>
@@ -250,42 +254,86 @@
     </div>
   </section>
 
-  <!-- Official Instagram Reel Embed Showcase -->
+  <!-- Featured Instagram & TikTok Reels Showcase (Thumbnail Cards Leading to Live Posts) -->
   <section id="reels" class="py-16 sm:py-20 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
         <div>
-          <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Vertical UGC Video Portfolio</span>
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Instagram &amp; TikTok Portfolio</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
             Featured Brand &amp; Product Reels
           </h2>
         </div>
         <p class="text-sm text-taupe max-w-md">
-          Direct-response product and lifestyle reels engineered with strong visual hooks, natural-light framing, and authentic storytelling.
+          Tap any thumbnail card below to watch the full Reel live on Instagram. More Instagram &amp; TikTok campaign reels coming soon.
         </p>
       </div>
 
-      <!-- 3 Official Instagram Embeds Grid -->
-      <div class="grid md:grid-cols-3 gap-8 items-start">
+      <!-- Platform Filter Pills -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-8">
+        <span class="px-4 py-1.5 rounded-full bg-espresso text-cream text-xs font-semibold">Instagram Reels (3)</span>
+        <a href="https://www.instagram.com/itsdeepyg/" target="_blank" rel="noopener" class="px-4 py-1.5 rounded-full bg-white border border-espresso/15 text-espresso hover:border-terracotta text-xs font-semibold transition">
+          @itsdeepyg on Instagram ↗
+        </a>
+        <span class="px-4 py-1.5 rounded-full bg-sand text-taupe text-xs font-semibold">
+          TikTok Reels &amp; More Links — Updating Soon
+        </span>
+      </div>
+
+      <!-- 3 Clickable Reel Thumbnail Cards -->
+      <div class="grid md:grid-cols-3 gap-8 lg:gap-10">
 
         <!-- REEL 01 -->
         <article class="flex flex-col">
-          <div class="ig-embed-wrapper">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/reel/CY8oq3BBxXd/?utm_source=ig_embed&amp;utm_campaign=loading"
-              data-instgrm-version="14"
-              style="background:#FFF; border:0; margin:0; padding:0; width:100%;"
-            >
-              <div style="padding:24px; text-align:center;">
-                <a href="https://www.instagram.com/reel/CY8oq3BBxXd/" target="_blank" rel="noopener" style="color:#C86D51; font-weight:600; font-size:14px; text-decoration:none;">
-                  Watch Reel 01 on Instagram (@itsdeepyg)
-                </a>
+          <a
+            href="https://www.instagram.com/reel/CY8oq3BBxXd/"
+            target="_blank"
+            rel="noopener"
+            class="reel-thumb-card group mx-auto max-w-[315px]"
+          >
+            <img
+              data-base="4611"
+              data-exts="jpg,JPG,jpeg,png,PNG"
+              src="4611.jpg"
+              alt="Beauty &amp; Styling Reel — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-center"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
+
+            <!-- Top Platform Pill -->
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
+                Instagram Reel • 01
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
+                Watch ↗
+              </span>
+            </div>
+
+            <!-- Center Play Circle -->
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-full bg-white/90 text-espresso flex items-center justify-center shadow-2xl group-hover:scale-110 group-hover:bg-terracotta group-hover:text-white transition duration-300">
+                <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
               </div>
-            </blockquote>
-          </div>
-          <div class="mt-4 px-1 max-w-[340px] mx-auto w-full">
-            <h3 class="font-serif text-lg font-semibold text-espresso">01 • Beauty &amp; Styling Showcase</h3>
+            </div>
+
+            <!-- Bottom Caption Overlay -->
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Beauty &amp; Cosmetics</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Product Swatch &amp; Editorial Look</p>
+              <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
+            </div>
+          </a>
+
+          <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-lg font-semibold text-espresso">Beauty &amp; Styling Showcase</h3>
+              <a href="https://www.instagram.com/reel/CY8oq3BBxXd/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
+                Open Reel ↗
+              </a>
+            </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
               Editorial beauty and styling showcase engineered with strong visual pacing and organic brand storytelling.
             </p>
@@ -294,22 +342,55 @@
 
         <!-- REEL 02 -->
         <article class="flex flex-col">
-          <div class="ig-embed-wrapper">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/reel/CYb_rM2hkMs/?utm_source=ig_embed&amp;utm_campaign=loading"
-              data-instgrm-version="14"
-              style="background:#FFF; border:0; margin:0; padding:0; width:100%;"
-            >
-              <div style="padding:24px; text-align:center;">
-                <a href="https://www.instagram.com/reel/CYb_rM2hkMs/" target="_blank" rel="noopener" style="color:#C86D51; font-weight:600; font-size:14px; text-decoration:none;">
-                  Watch Reel 02 on Instagram (@itsdeepyg)
-                </a>
+          <a
+            href="https://www.instagram.com/reel/CYb_rM2hkMs/"
+            target="_blank"
+            rel="noopener"
+            class="reel-thumb-card group mx-auto max-w-[315px]"
+          >
+            <img
+              data-base="4677"
+              data-exts="jpg,JPG,jpeg,png,PNG"
+              src="4677.jpg"
+              alt="Fashion &amp; Lifestyle Reel — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-top"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
+
+            <!-- Top Platform Pill -->
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
+                Instagram Reel • 02
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
+                Watch ↗
+              </span>
+            </div>
+
+            <!-- Center Play Circle -->
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-full bg-white/90 text-espresso flex items-center justify-center shadow-2xl group-hover:scale-110 group-hover:bg-terracotta group-hover:text-white transition duration-300">
+                <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
               </div>
-            </blockquote>
-          </div>
-          <div class="mt-4 px-1 max-w-[340px] mx-auto w-full">
-            <h3 class="font-serif text-lg font-semibold text-espresso">02 • Fashion &amp; Lifestyle Hook</h3>
+            </div>
+
+            <!-- Bottom Caption Overlay -->
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Fashion &amp; Lifestyle</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Lookbook &amp; Styling Transition</p>
+              <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
+            </div>
+          </a>
+
+          <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-lg font-semibold text-espresso">Fashion &amp; Lifestyle Hook</h3>
+              <a href="https://www.instagram.com/reel/CYb_rM2hkMs/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
+                Open Reel ↗
+              </a>
+            </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
               Crisp natural-light framing and expressive on-camera presence tailored for paid social ads and organic discovery.
             </p>
@@ -318,28 +399,185 @@
 
         <!-- REEL 03 -->
         <article class="flex flex-col">
-          <div class="ig-embed-wrapper">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/reel/CU91Wazo9oj/?utm_source=ig_embed&amp;utm_campaign=loading"
-              data-instgrm-version="14"
-              style="background:#FFF; border:0; margin:0; padding:0; width:100%;"
-            >
-              <div style="padding:24px; text-align:center;">
-                <a href="https://www.instagram.com/reel/CU91Wazo9oj/" target="_blank" rel="noopener" style="color:#C86D51; font-weight:600; font-size:14px; text-decoration:none;">
-                  Watch Reel 03 on Instagram (@itsdeepyg)
-                </a>
+          <a
+            href="https://www.instagram.com/reel/CU91Wazo9oj/"
+            target="_blank"
+            rel="noopener"
+            class="reel-thumb-card group mx-auto max-w-[315px]"
+          >
+            <img
+              data-base="1000031879"
+              data-exts="png,PNG,jpg,JPG,jpeg"
+              src="1000031879.png"
+              alt="Brand Campaign Reel — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-top"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
+
+            <!-- Top Platform Pill -->
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
+                Instagram Reel • 03
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
+                Watch ↗
+              </span>
+            </div>
+
+            <!-- Center Play Circle -->
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-16 h-16 rounded-full bg-white/90 text-espresso flex items-center justify-center shadow-2xl group-hover:scale-110 group-hover:bg-terracotta group-hover:text-white transition duration-300">
+                <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
               </div>
-            </blockquote>
-          </div>
-          <div class="mt-4 px-1 max-w-[340px] mx-auto w-full">
-            <h3 class="font-serif text-lg font-semibold text-espresso">03 • Product &amp; Brand Feature</h3>
+            </div>
+
+            <!-- Bottom Caption Overlay -->
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Brand Campaign</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Editorial Feature &amp; Story</p>
+              <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
+            </div>
+          </a>
+
+          <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-serif text-lg font-semibold text-espresso">Product &amp; Brand Feature</h3>
+              <a href="https://www.instagram.com/reel/CU91Wazo9oj/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
+                Open Reel ↗
+              </a>
+            </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
               Engaging vertical campaign piece highlighting aesthetic presentation, audience retention, and brand alignment.
             </p>
           </div>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Audience & Insights Section (UAE/GCC + Chicago USA + UK & Europe + Meta/TikTok Demo Slots) -->
+  <section id="audience" class="py-16 sm:py-20 px-4 sm:px-6 bg-sand/60 border-t border-espresso/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta block mb-2">Cross-Border Reach &amp; Demographics</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
+            Global Audience &amp; Platform Insights
+          </h2>
+        </div>
+        <p class="text-sm text-taupe max-w-md">
+          High-purchasing international viewership led by the UAE &amp; Gulf markets alongside Tier-1 US, UK, and European hubs.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Top Markets Breakdown -->
+        <div class="lg:col-span-6 bg-white p-6 sm:p-8 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between space-y-6">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-blush text-terracottaDark text-xs font-bold">Top Audience Geographies</span>
+            <h3 class="font-serif text-2xl font-semibold text-espresso mt-3">
+              Strongest Reach in UAE &amp; Gulf Countries + US &amp; Europe
+            </h3>
+            <p class="text-xs sm:text-sm text-taupe mt-2 leading-relaxed">
+              Ideal for luxury beauty, fragrance, fashion, jewelry, and consumer tech brands targeting high-intent shoppers across the Middle East, North America, and Western Europe.
+            </p>
+          </div>
+
+          <!-- Region Pills & Highlights -->
+          <div class="space-y-3">
+            <div class="p-4 rounded-2xl bg-cream border border-terracotta/25">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-terracottaDark">Primary Audience Hub</span>
+                <span class="text-xs font-bold text-espresso">#1 Top Region</span>
+              </div>
+              <p class="font-serif text-lg font-semibold text-espresso mt-1">UAE &amp; Gulf Countries (GCC)</p>
+              <p class="text-xs text-taupe mt-0.5">High-engagement beauty, luxury lifestyle, and fashion audience across Dubai, Abu Dhabi &amp; wider GCC.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-taupe">North America</p>
+                <p class="text-sm font-bold text-espresso mt-1">Chicago, USA</p>
+                <p class="text-xs text-taupe mt-0.5">Active US metro reach + Boise, ID creator base.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-taupe">UK &amp; Western Europe</p>
+                <p class="text-sm font-bold text-espresso mt-1">UK, France, Spain, Germany &amp; Netherlands</p>
+                <p class="text-xs text-taupe mt-0.5">Multilingual European appeal (EN / ES / FR).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Meta & TikTok Insights Screenshot Slots -->
+        <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
+          <!-- Meta Insights Card -->
+          <div class="bg-white p-5 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-sand text-espresso text-[11px] font-bold">Meta Insights</span>
+                <span class="text-[11px] text-taupe">Instagram / FB</span>
+              </div>
+              <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-cream border border-dashed border-espresso/20 relative flex items-center justify-center">
+                <img
+                  id="imgMetaDemo"
+                  data-base="meta-demo"
+                  data-exts="png,PNG,jpg,JPG,jpeg"
+                  src="meta-demo.png"
+                  alt="Meta Audience Demographics Screenshot"
+                  class="w-full h-full object-cover hidden"
+                  onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');"
+                />
+                <div class="p-5 text-center space-y-2">
+                  <div class="w-10 h-10 rounded-full bg-blush/70 text-terracottaDark mx-auto flex items-center justify-center font-bold text-sm">IG</div>
+                  <p class="text-xs font-bold text-espresso">Meta Audience &amp; Reach Insights</p>
+                  <p class="text-[11px] text-taupe leading-relaxed">
+                    Verified traffic across UAE, GCC, Chicago (USA), UK, France, Spain, Germany &amp; Netherlands.
+                  </p>
+                  <span class="inline-block px-2.5 py-1 rounded-full bg-sand text-[10px] font-semibold text-taupe">
+                    Insights Screenshot Slot (meta-demo.png)
+                  </span>
+                </div>
+              </div>
+            </div>
+            <p class="text-[11px] text-taupe mt-3">Live Meta Business Suite / Professional Dashboard metrics available on request.</p>
+          </div>
+
+          <!-- TikTok Insights Card -->
+          <div class="bg-white p-5 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-sand text-espresso text-[11px] font-bold">TikTok Analytics</span>
+                <span class="text-[11px] text-taupe">US &amp; Global</span>
+              </div>
+              <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-cream border border-dashed border-espresso/20 relative flex items-center justify-center">
+                <img
+                  id="imgTiktokDemo"
+                  data-base="tiktok-demo"
+                  data-exts="png,PNG,jpg,JPG,jpeg"
+                  src="tiktok-demo.png"
+                  alt="TikTok Audience Demographics Screenshot"
+                  class="w-full h-full object-cover hidden"
+                  onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');"
+                />
+                <div class="p-5 text-center space-y-2">
+                  <div class="w-10 h-10 rounded-full bg-espresso text-cream mx-auto flex items-center justify-center font-bold text-sm">TT</div>
+                  <p class="text-xs font-bold text-espresso">TikTok Creator Analytics</p>
+                  <p class="text-[11px] text-taupe leading-relaxed">
+                    US-targeted &amp; international viewer demographics, watch-time retention, and campaign performance.
+                  </p>
+                  <span class="inline-block px-2.5 py-1 rounded-full bg-sand text-[10px] font-semibold text-taupe">
+                    Insights Screenshot Slot (tiktok-demo.png)
+                  </span>
+                </div>
+              </div>
+            </div>
+            <p class="text-[11px] text-taupe mt-3">Updated TikTok Studio audience &amp; campaign screenshots available on request.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -438,20 +676,4 @@
             <p class="text-xs text-taupe mt-1">Ideal for testing creative hooks on TikTok, Reels &amp; Shorts.</p>
             <ul class="mt-6 space-y-2.5 text-sm text-espresso/90">
               <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> 15–45 sec edited vertical video</li>
-              <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> Custom scriptwriting &amp; 2 hook variations</li>
-              <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> Native text captions + voiceover / ASMR</li>
-              <li class="flex items-start gap-2"><span class="text-terracotta font-bold">✓</span> 1 complimentary revision round</li>
-            </ul>
-          </div>
-          <a href="#contact" onclick="prefillPackage('1 Hero UGC Video')" class="mt-8 block text-center py-3 rounded-full border border-espresso text-espresso font-semibold text-xs hover:bg-espresso hover:text-white transition">
-            Request Rate Card
-          </a>
-        </div>
-
-        <!-- Package 2 (Featured) -->
-        <div class="p-7 rounded-3xl bg-espresso text-cream shadow-xl relative flex flex-col justify-between ring-2 ring-terracotta">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-terracotta text-white text-xs font-bold">Most Popular</span>
-              <span class="text-xs text-cream/70">Best ROAS</span>
-            </div>
+              <li class="flex items-start gap-
