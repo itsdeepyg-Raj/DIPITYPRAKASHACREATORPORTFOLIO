@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dipity Prakasha (@itsdeepyg) — Vivacious Global Influencer Creating US UGC Content</title>
-  <meta name="description" content="Official UGC Creator &amp; Influencer Portfolio for Dipity Prakasha (@itsdeepyg), based in Boise, Idaho, USA. Originally from Mumbai (Bombay), India, with 4+ years of global experience across Fashion, Beauty, Home Appliances, Hospitality &amp; Tech." />
+  <meta name="description" content="Official UGC Creator &amp; Influencer Portfolio for Dipity Prakasha (@itsdeepyg), based in Boise, Idaho, USA. Originally from Mumbai (Bombay), India, with 4+ years of global experience across Fashion, Beauty, Skincare, Home Appliances, Hospitality &amp; Tech." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -52,10 +52,23 @@
     .marquee-track {
       display: flex;
       width: max-content;
-      animation: marqueeScroll 36s linear infinite;
+      animation: marqueeScroll 38s linear infinite;
     }
     .marquee-track:hover {
       animation-play-state: paused;
+    }
+
+    /* Embedded Vertical Video Frame */
+    .embed-video-shell {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 9 / 16;
+      border-radius: 1.75rem;
+      overflow: hidden;
+      background: #1C1816;
+      box-shadow: 0 24px 50px -12px rgba(35, 29, 26, 0.28);
+      border: 4px solid #FFFFFF;
     }
 
     /* Clickable Vertical Thumbnail Card */
@@ -106,7 +119,8 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-taupe">
-        <a href="#reels" class="hover:text-terracotta transition">Featured Reels</a>
+        <a href="#talking-head" class="hover:text-terracotta transition">Watch Reel</a>
+        <a href="#reels" class="hover:text-terracotta transition">Brand Campaigns</a>
         <a href="#audience" class="hover:text-terracotta transition">Verified Insights</a>
         <a href="#about" class="hover:text-terracotta transition">Niches &amp; Bio</a>
         <a href="#packages" class="hover:text-terracotta transition">Packages</a>
@@ -135,7 +149,7 @@
         </h1>
 
         <p class="text-base sm:text-lg text-taupe leading-relaxed max-w-2xl">
-          Hi, I’m <strong class="text-espresso font-semibold">Dipity Prakasha</strong> (<a href="https://www.instagram.com/itsdeepyg/" target="_blank" rel="noopener" class="text-terracotta font-semibold underline decoration-terracotta/40 hover:decoration-terracotta">@itsdeepyg</a>), a US-based Fashion, Beauty, Lifestyle, Home &amp; Tech creator located in <strong class="text-espresso font-semibold">Boise, Idaho</strong>. Currently partnering on US TikTok, Instagram, and music campaigns—including <strong class="text-espresso font-semibold">Revive App</strong> and Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong>—I bring <strong class="text-espresso font-semibold">4+ years of international creator experience</strong> that began in my early teens in <strong class="text-espresso font-semibold">Mumbai (Bombay), India</strong>, working with global names like <strong class="text-espresso font-semibold">Maybelline New York, L’Oréal Paris, Revlon, Swarovski, and AGARO</strong>.
+          Hi, I’m <strong class="text-espresso font-semibold">Dipity Prakasha</strong> (<a href="https://www.instagram.com/itsdeepyg/" target="_blank" rel="noopener" class="text-terracotta font-semibold underline decoration-terracotta/40 hover:decoration-terracotta">@itsdeepyg</a>), a US-based Fashion, Beauty, Lifestyle, Home &amp; Tech creator located in <strong class="text-espresso font-semibold">Boise, Idaho</strong>. Currently partnering on US TikTok, Instagram, and music campaigns—including <strong class="text-espresso font-semibold">Revive App</strong>, <strong class="text-espresso font-semibold">BELORA Paris</strong>, <strong class="text-espresso font-semibold">Ura Skincare</strong>, and Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong>—I bring <strong class="text-espresso font-semibold">4+ years of international creator experience</strong> that began in my early teens in <strong class="text-espresso font-semibold">Mumbai (Bombay), India</strong>, working with global names like <strong class="text-espresso font-semibold">Maybelline New York, L’Oréal Paris, Revlon, Swarovski, and AGARO</strong>.
         </p>
 
         <!-- Key Stats Strip -->
@@ -156,11 +170,11 @@
 
         <!-- Direct Contact & CTA Bar -->
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="#reels" class="px-6 py-3.5 rounded-full bg-terracotta text-white font-semibold text-sm hover:bg-terracottaDark transition shadow-md shadow-terracotta/20">
-            Explore Featured Reels
+          <a href="#talking-head" class="px-6 py-3.5 rounded-full bg-terracotta text-white font-semibold text-sm hover:bg-terracottaDark transition shadow-md shadow-terracotta/20">
+            Watch Talking-Head Reel
           </a>
-          <a href="#audience" class="px-5 py-3.5 rounded-full bg-espresso text-cream font-semibold text-xs sm:text-sm hover:bg-espresso/90 transition">
-            View TT &amp; IG Insights
+          <a href="#reels" class="px-5 py-3.5 rounded-full bg-espresso text-cream font-semibold text-xs sm:text-sm hover:bg-espresso/90 transition">
+            Explore Brand Reels
           </a>
           <button type="button" onclick="copyText('itsdeepyg@gmail.com', 'Email copied!')" class="px-4 py-3.5 rounded-full bg-white border border-espresso/15 text-espresso font-semibold text-xs sm:text-sm hover:border-terracotta transition flex items-center gap-2">
             <span>itsdeepyg@gmail.com</span>
@@ -175,9 +189,9 @@
           <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-sand border-4 border-white shadow-2xl relative">
             <img
               id="imgHero"
-              data-base="1000031879"
-              data-exts="png,PNG,jpg,JPG,jpeg"
-              src="1000031879.png"
+              data-base="PicsArt_12-25-01.01.37"
+              data-exts="jpg,JPG,jpeg,png,PNG"
+              src="PicsArt_12-25-01.01.37.jpg"
               alt="Dipity Prakasha — US UGC Creator &amp; Global Influencer in Boise, Idaho"
               class="w-full h-full object-cover object-top"
             />
@@ -214,7 +228,7 @@
       <p class="text-xs font-bold uppercase tracking-[0.18em] text-taupe">
         US, European &amp; International Brand Collaborations
       </p>
-      <span class="text-xs font-medium text-terracottaDark">Beauty • Fashion • Home Appliances • Tech Apps • Hospitality</span>
+      <span class="text-xs font-medium text-terracottaDark">Beauty • Skincare • Fashion • Home Appliances • Tech Apps • Music</span>
     </div>
 
     <div class="relative w-full overflow-hidden">
@@ -224,6 +238,10 @@
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">XTDADON (CANADIAN SINGER)</span>
         <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">BELORA PARIS</span>
+        <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">URA SKINCARE</span>
+        <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">L’ORÉAL PARIS</span>
@@ -233,8 +251,6 @@
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">SWAROVSKI</span>
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">AGARO HOME APPLIANCES</span>
-        <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">TOP INDIAN BEAUTY &amp; FASHION BRANDS</span>
         <span class="text-terracotta">✦</span>
 
         <!-- Set 2 -->
@@ -242,6 +258,10 @@
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">XTDADON (CANADIAN SINGER)</span>
         <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">BELORA PARIS</span>
+        <span class="text-terracotta">✦</span>
+        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">URA SKINCARE</span>
+        <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">MAYBELLINE NEW YORK</span>
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">L’ORÉAL PARIS</span>
@@ -252,13 +272,62 @@
         <span class="text-terracotta">✦</span>
         <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">AGARO HOME APPLIANCES</span>
         <span class="text-terracotta">✦</span>
-        <span class="font-serif text-xl sm:text-2xl font-semibold text-espresso/85 tracking-wide">TOP INDIAN BEAUTY &amp; FASHION BRANDS</span>
-        <span class="text-terracotta">✦</span>
       </div>
     </div>
   </section>
 
-  <!-- Featured TikTok & Instagram Reels Showcase (5 Live Links) -->
+  <!-- Direct Embedded Google Drive Talking-Head Video Showcase -->
+  <section id="talking-head" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-b border-espresso/10">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Embedded 9:16 Video Player -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="embed-video-shell">
+          <iframe
+            src="https://drive.google.com/file/d/1WzhOBzfALeZQQUhEOV0rRcEnB32g9xPs/preview"
+            title="Dipity Prakasha — US Talking-Head UGC Sample"
+            class="w-full h-full border-0"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Video Breakdown & Talking-Head Pitch -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blush text-terracottaDark text-xs font-bold">
+          <span>Featured On-Camera Delivery • Plays Directly on Page</span>
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso leading-tight">
+          High-retention talking-head hooks engineered for US TikTok &amp; Meta Ads.
+        </h2>
+        <p class="text-sm sm:text-base text-taupe leading-relaxed">
+          Press play directly in the frame to preview my natural on-camera energy, articulate English delivery, and authentic product storytelling—ready for paid Spark Ads, Meta Reels whitelisting, and organic brand launches.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-1">
+          <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
+            <p class="text-xs font-bold text-espresso uppercase tracking-wider">Hook &amp; Pacing Structure</p>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">3-second pattern-interrupt opener, clear problem/solution demo, and crisp call-to-action tailored for US buyers.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-cream border border-espresso/10">
+            <p class="text-xs font-bold text-espresso uppercase tracking-wider">Bilingual &amp; Accent Versatility</p>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Filmed in native/bilingual English or conversational Spanish with clean natural lighting and 4K clarity.</p>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center gap-3">
+          <a href="#contact" class="px-6 py-3 rounded-full bg-espresso text-cream font-semibold text-xs sm:text-sm hover:bg-terracotta transition">
+            Book a Custom Talking-Head Video
+          </a>
+          <a href="#reels" class="px-5 py-3 rounded-full bg-sand text-espresso font-semibold text-xs sm:text-sm hover:bg-blush transition">
+            Browse 5 Brand Campaign Links ↓
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured TikTok & Instagram Reels Showcase (5 Verified Campaign Links) -->
   <section id="reels" class="py-16 sm:py-20 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
@@ -292,7 +361,7 @@
       <!-- 5 Clickable Reel Thumbnail Cards Grid -->
       <div id="reelsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
 
-        <!-- TIKTOK REEL 01 (AGARO Home Appliance Demo) -->
+        <!-- TIKTOK REEL 01: Christmas Fashion Outfits -->
         <article data-platform="tiktok" class="reel-item flex flex-col">
           <a
             href="https://vt.tiktok.com/ZSGY7TCud/"
@@ -301,17 +370,17 @@
             class="reel-thumb-card group mx-auto max-w-[315px]"
           >
             <img
-              data-base="1000035638"
+              data-base="PicsArt_07-08-10.29.07"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="1000035638.jpg"
-              alt="AGARO Cordless Spin Mop Collaboration — Dipity Prakasha (@itsdeepyg)"
+              src="PicsArt_07-08-10.29.07.jpg"
+              alt="Christmas Fashion Outfits — Dipity Prakasha (@itsdeepyg)"
               class="w-full h-full object-cover object-top"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
 
             <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-espresso/85 backdrop-blur-md text-white text-[11px] font-semibold border border-white/20">
-                TikTok • 01
+                TikTok • Fashion
               </span>
               <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
                 Watch ↗
@@ -327,26 +396,26 @@
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 text-white">
-              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Home &amp; Appliance Tech</p>
-              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">AGARO Cordless Spin Mop Demo</p>
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Seasonal Lookbook</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Christmas Fashion Outfits</p>
               <p class="text-xs text-white/80 mt-1">Tap to watch on TikTok (@itsdeepyg)</p>
             </div>
           </a>
 
           <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Home &amp; Appliance Showcase</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">Christmas Fashion Outfits</h3>
               <a href="https://vt.tiktok.com/ZSGY7TCud/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
                 Open TikTok ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
-              Full-body product demonstration for AGARO showcasing real-world home tech utility and upbeat on-camera delivery.
+              Festive holiday styling and outfit transitions crafted for high watch-time retention and seasonal US apparel campaigns.
             </p>
           </div>
         </article>
 
-        <!-- TIKTOK REEL 02 (Hospitality, Dining & Lifestyle) -->
+        <!-- TIKTOK REEL 02: Beauty Talking Head -->
         <article data-platform="tiktok" class="reel-item flex flex-col">
           <a
             href="https://vt.tiktok.com/ZSGYvn6K4/"
@@ -355,17 +424,17 @@
             class="reel-thumb-card group mx-auto max-w-[315px]"
           >
             <img
-              data-base="1000035639"
+              data-base="PicsArt_12-25-01.01.37"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="1000035639.jpg"
-              alt="Hospitality, Dining &amp; Celebration Lifestyle — Dipity Prakasha (@itsdeepyg)"
-              class="w-full h-full object-cover object-center"
+              src="PicsArt_12-25-01.01.37.jpg"
+              alt="Beauty Talking Head — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-top"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
 
             <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-espresso/85 backdrop-blur-md text-white text-[11px] font-semibold border border-white/20">
-                TikTok • 02
+                TikTok • Beauty
               </span>
               <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
                 Watch ↗
@@ -381,26 +450,26 @@
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 text-white">
-              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Dining &amp; Hospitality</p>
-              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Culinary &amp; Celebration Lifestyle</p>
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Direct-to-Camera UGC</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Beauty Talking Head</p>
               <p class="text-xs text-white/80 mt-1">Tap to watch on TikTok (@itsdeepyg)</p>
             </div>
           </a>
 
           <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Hospitality &amp; Dining Feature</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">Beauty Talking Head</h3>
               <a href="https://vt.tiktok.com/ZSGYvn6K4/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
                 Open TikTok ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
-              Vibrant dining, dessert, and celebration content built for restaurant venues, F&amp;B launches, and lifestyle brands.
+              Conversational beauty review and product breakdown built for TikTok For You discovery and Spark Ads conversion.
             </p>
           </div>
         </article>
 
-        <!-- INSTAGRAM REEL 01 -->
+        <!-- INSTAGRAM REEL 01: Ura Skincare -->
         <article data-platform="instagram" class="reel-item flex flex-col">
           <a
             href="https://www.instagram.com/reel/CY8oq3BBxXd/"
@@ -409,17 +478,17 @@
             class="reel-thumb-card group mx-auto max-w-[315px]"
           >
             <img
-              data-base="4611"
+              data-base="PicsArt_12-25-01.01.37"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="4611.jpg"
-              alt="Beauty &amp; Styling Reel — Dipity Prakasha (@itsdeepyg)"
-              class="w-full h-full object-cover object-center"
+              src="PicsArt_12-25-01.01.37.jpg"
+              alt="Ura Skincare — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-top"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
 
             <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
-                Instagram • 01
+                Instagram • Skincare
               </span>
               <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
                 Watch ↗
@@ -435,26 +504,26 @@
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 text-white">
-              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Beauty &amp; Cosmetics</p>
-              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Product Swatch &amp; Editorial Look</p>
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Botanical Skincare</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Ura Skincare</p>
               <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
             </div>
           </a>
 
           <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Beauty &amp; Styling Showcase</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">Ura Skincare</h3>
               <a href="https://www.instagram.com/reel/CY8oq3BBxXd/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
                 Open Reel ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
-              Editorial beauty and styling showcase engineered with strong visual pacing and organic brand storytelling.
+              Sponsored skincare routine and texture demo highlighting radiant skin prep and botanical formulation benefits.
             </p>
           </div>
         </article>
 
-        <!-- INSTAGRAM REEL 02 -->
+        <!-- INSTAGRAM REEL 02: BELORA Paris -->
         <article data-platform="instagram" class="reel-item flex flex-col">
           <a
             href="https://www.instagram.com/reel/CYb_rM2hkMs/"
@@ -463,17 +532,17 @@
             class="reel-thumb-card group mx-auto max-w-[315px]"
           >
             <img
-              data-base="4677"
+              data-base="PicsArt_12-25-12.41.40"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="4677.jpg"
-              alt="Fashion &amp; Lifestyle Reel — Dipity Prakasha (@itsdeepyg)"
-              class="w-full h-full object-cover object-top"
+              src="PicsArt_12-25-12.41.40.jpg"
+              alt="BELORA Paris — Dipity Prakasha (@itsdeepyg)"
+              class="w-full h-full object-cover object-center"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
 
             <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
-                Instagram • 02
+                Instagram • Cosmetics
               </span>
               <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
                 Watch ↗
@@ -489,26 +558,26 @@
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 text-white">
-              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Fashion &amp; Lifestyle</p>
-              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Lookbook &amp; Styling Transition</p>
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Beauty &amp; Makeup</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">BELORA Paris</p>
               <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
             </div>
           </a>
 
           <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Fashion &amp; Lifestyle Hook</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">BELORA Paris</h3>
               <a href="https://www.instagram.com/reel/CYb_rM2hkMs/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
                 Open Reel ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
-              Crisp natural-light framing and expressive on-camera presence tailored for paid social ads and organic discovery.
+              Glam cosmetics application and shade showcase for BELORA Paris with crisp lighting and organic creator storytelling.
             </p>
           </div>
         </article>
 
-        <!-- INSTAGRAM REEL 03 -->
+        <!-- INSTAGRAM REEL 03: XTDadon — Canadian Singer -->
         <article data-platform="instagram" class="reel-item flex flex-col">
           <a
             href="https://www.instagram.com/reel/CU91Wazo9oj/"
@@ -517,17 +586,17 @@
             class="reel-thumb-card group mx-auto max-w-[315px]"
           >
             <img
-              data-base="1000031879"
-              data-exts="png,PNG,jpg,JPG,jpeg"
-              src="1000031879.png"
-              alt="Brand Campaign Reel — Dipity Prakasha (@itsdeepyg)"
+              data-base="PicsArt_07-08-10.29.07"
+              data-exts="jpg,JPG,jpeg,png,PNG"
+              src="PicsArt_07-08-10.29.07.jpg"
+              alt="XTDadon Canadian Singer — Dipity Prakasha (@itsdeepyg)"
               class="w-full h-full object-cover object-top"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-black/25"></div>
 
             <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-semibold border border-white/15">
-                Instagram • 03
+                Instagram • Music Promo
               </span>
               <span class="px-2.5 py-1 rounded-full bg-terracotta text-white text-[11px] font-bold">
                 Watch ↗
@@ -543,21 +612,21 @@
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 text-white">
-              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Brand Campaign</p>
-              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">Editorial Feature &amp; Story</p>
+              <p class="text-[11px] uppercase tracking-wider text-white/80 font-semibold">Music Release Campaign</p>
+              <p class="font-serif text-lg font-semibold leading-snug mt-0.5">XTDadon — Canadian Singer</p>
               <p class="text-xs text-white/80 mt-1">Tap to open on Instagram (@itsdeepyg)</p>
             </div>
           </a>
 
           <div class="mt-4 px-1 max-w-[315px] mx-auto w-full">
             <div class="flex items-center justify-between gap-2">
-              <h3 class="font-serif text-lg font-semibold text-espresso">Product &amp; Brand Feature</h3>
+              <h3 class="font-serif text-lg font-semibold text-espresso">XTDadon — Canadian Singer</h3>
               <a href="https://www.instagram.com/reel/CU91Wazo9oj/" target="_blank" rel="noopener" class="text-xs font-semibold text-terracotta hover:underline shrink-0">
                 Open Reel ↗
               </a>
             </div>
             <p class="text-xs text-taupe mt-1 leading-relaxed">
-              Engaging vertical campaign piece highlighting aesthetic presentation, audience retention, and brand alignment.
+              Official North American music release promotion featuring Canadian recording artist XTDadon across Instagram Reels.
             </p>
           </div>
         </article>
@@ -712,167 +781,52 @@
           </div>
         </div>
       </div>
-
-      <!-- Verified Analytics Screenshots Proof Strip (9 Screenshots — Click to Enlarge) -->
-      <div class="bg-white p-6 sm:p-7 rounded-3xl border border-espresso/10 shadow-sm">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <div>
-            <h3 class="font-serif text-xl font-semibold text-espresso">Verified TikTok &amp; Instagram Analytics Screenshots (9)</h3>
-            <p class="text-xs text-taupe">Tap any dashboard screenshot below to inspect full-resolution US, Canada, UAE &amp; European breakdowns.</p>
-          </div>
-          <span class="text-[11px] font-semibold text-terracottaDark">Click any card to zoom ↗</span>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
-          <!-- SS 1 -->
-          <button type="button" onclick="openLightbox('1000035625.jpg', 'TikTok Video Analysis: UAE (16.2%), US (12.2%), France (6.8%), UK (5.0%), Saudi Arabia (5.0%)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035625" data-exts="jpg,JPG,jpeg,png" src="1000035625.jpg" alt="TikTok Analytics UAE US France UK" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">TT Global Reach</p>
-              <p class="text-[10px] text-taupe truncate">UAE 16.2% • US 12.2%</p>
-            </div>
-          </button>
-
-          <!-- SS 2 -->
-          <button type="button" onclick="openLightbox('1000035626.jpg', 'TikTok US City Breakdown: Chicago (8.8%) leading US metro viewership')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035626" data-exts="jpg,JPG,jpeg,png" src="1000035626.jpg" alt="TikTok US City Breakdown Chicago 8.8%" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">US Metro: Chicago</p>
-              <p class="text-[10px] text-taupe truncate">Chicago 8.8% Share</p>
-            </div>
-          </button>
-
-          <!-- SS 3 -->
-          <button type="button" onclick="openLightbox('1000035627.jpg', 'TikTok Video Analysis: UAE (23.8%), United States (15.6%), Kuwait (7.8%), Qatar (5.8%), Saudi Arabia (5.8%)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035627" data-exts="jpg,JPG,jpeg,png" src="1000035627.jpg" alt="TikTok UAE 23.8% US 15.6% GCC" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">UAE &amp; US Surge</p>
-              <p class="text-[10px] text-taupe truncate">UAE 23.8% • US 15.6%</p>
-            </div>
-          </button>
-
-          <!-- SS 4 -->
-          <button type="button" onclick="openLightbox('1000035628.jpg', 'TikTok US Metro Cities: Los Angeles (4.3%), Atlanta (2.2%), Fremont / Silicon Valley (2.2%), New York (2.2%)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035628" data-exts="jpg,JPG,jpeg,png" src="1000035628.jpg" alt="TikTok US Cities LA Atlanta Fremont NY" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">Fremont, LA &amp; NYC</p>
-              <p class="text-[10px] text-taupe truncate">Silicon Valley • LA • NY</p>
-            </div>
-          </button>
-
-          <!-- SS 5 -->
-          <button type="button" onclick="openLightbox('1000035632.jpg', 'TikTok Global Distribution: UAE, US, Kuwait, Saudi Arabia, Malaysia, Qatar, France, Singapore')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035632" data-exts="jpg,JPG,jpeg,png" src="1000035632.jpg" alt="TikTok Global Distribution GCC France Singapore" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">GCC &amp; EU Reach</p>
-              <p class="text-[10px] text-taupe truncate">Kuwait • Qatar • France</p>
-            </div>
-          </button>
-
-          <!-- SS 6 -->
-          <button type="button" onclick="openLightbox('1000035635.jpg', 'TikTok Locations: UAE (11.8%), United States (8.0%), France (6.8%), Qatar (4.7%), Kuwait (3.5%), Canada (3.2%), UK (2.7%), Belgium (2.4%)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035635" data-exts="jpg,JPG,jpeg,png" src="1000035635.jpg" alt="TikTok Canada US France UAE Belgium" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">Canada &amp; EU Mix</p>
-              <p class="text-[10px] text-taupe truncate">CA 3.2% • FR 6.8% • BE 2.4%</p>
-            </div>
-          </button>
-
-          <!-- SS 7 -->
-          <button type="button" onclick="openLightbox('1000035636.jpg', 'TikTok Audience Gender &amp; Age: 60% Male, 37% Female; 61% aged 25–44 (46% aged 25–34, 15% aged 35–44)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035636" data-exts="jpg,JPG,jpeg,png" src="1000035636.jpg" alt="TikTok Gender 60% Male 37% Female and Age 25-44" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">Gender &amp; Age Split</p>
-              <p class="text-[10px] text-taupe truncate">60% M / 37% F • 25–44</p>
-            </div>
-          </button>
-
-          <!-- SS 8 -->
-          <button type="button" onclick="openLightbox('1000035637.jpg', 'TikTok Canada City Breakdown: Toronto (18.2%), Ajax (9.1%), Hamilton (9.1%), Innisfil (9.1%), Montreal (9.1%)')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035637" data-exts="jpg,JPG,jpeg,png" src="1000035637.jpg" alt="TikTok Canada Toronto 18.2% Montreal 9.1%" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">Canada: Toronto</p>
-              <p class="text-[10px] text-taupe truncate">Toronto 18.2% • MTL 9.1%</p>
-            </div>
-          </button>
-
-          <!-- SS 9 -->
-          <button type="button" onclick="openLightbox('1000035633.jpg', 'Instagram Reel Insights: 99.3% Non-Follower Reach with International Discovery')" class="group text-left rounded-2xl overflow-hidden border border-espresso/10 bg-cream hover:border-terracotta transition shadow-sm">
-            <div class="aspect-[9/16] overflow-hidden bg-sand">
-              <img data-base="1000035633" data-exts="jpg,JPG,jpeg,png" src="1000035633.jpg" alt="Instagram Reel Insights 99.3% Non-Follower Reach" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-            </div>
-            <div class="p-2.5">
-              <p class="text-[11px] font-bold text-espresso truncate">IG Reel Insights</p>
-              <p class="text-[10px] text-taupe truncate">99.3% Non-Followers</p>
-            </div>
-          </button>
-        </div>
-      </div>
     </div>
   </section>
 
   <!-- About Dipity, Niches & Career Background (4-Card Niche Visual Showcase + Bio) -->
   <section id="about" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-espresso/10">
     <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-      <!-- 4-Photo Multi-Niche Editorial Grid -->
+      <!-- 4-Photo Multi-Niche Editorial Grid using Your Exact Uploaded GitHub Filenames -->
       <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-5">
         <div class="space-y-2.5">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
-              id="imgBeauty"
-              data-base="4611"
+              data-base="PicsArt_07-08-10.29.07"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="4611.jpg"
-              alt="Dipity Prakasha Beauty and Cosmetics UGC Showcase"
-              class="w-full h-full object-cover object-center hover:scale-105 transition duration-500"
+              src="PicsArt_07-08-10.29.07.jpg"
+              alt="Dipity Prakasha Fashion and Luxury Editorial"
+              class="w-full h-full object-cover object-top hover:scale-105 transition duration-500"
             />
           </div>
           <div class="px-1">
-            <p class="text-xs font-bold text-espresso">Beauty &amp; Botanical Skincare</p>
-            <p class="text-[11px] text-taupe">Lip swatches, compacts &amp; ingredient breakdowns</p>
+            <p class="text-xs font-bold text-espresso">Fashion &amp; Luxury Editorial</p>
+            <p class="text-[11px] text-taupe">Couture styling, resort wear &amp; jewelry campaigns</p>
           </div>
         </div>
 
         <div class="space-y-2.5 sm:mt-6">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
-              id="imgFashion"
-              data-base="4677"
+              data-base="PicsArt_12-25-01.01.37"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="4677.jpg"
-              alt="Dipity Prakasha Fashion and Lifestyle Editorial"
+              src="PicsArt_12-25-01.01.37.jpg"
+              alt="Dipity Prakasha Beauty and Botanical Skincare"
               class="w-full h-full object-cover object-top hover:scale-105 transition duration-500"
             />
           </div>
           <div class="px-1">
-            <p class="text-xs font-bold text-espresso">Fashion &amp; Luxury Styling</p>
-            <p class="text-[11px] text-taupe">Lookbooks, jewelry styling &amp; editorial campaigns</p>
+            <p class="text-xs font-bold text-espresso">Beauty &amp; Botanical Skincare</p>
+            <p class="text-[11px] text-taupe">BELORA Paris, Ura Skincare &amp; ingredient breakdowns</p>
           </div>
         </div>
 
         <div class="space-y-2.5">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
-              id="imgHomeTech"
-              data-base="1000035638"
+              data-base="PicsArt_11-26-08.35.02"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="1000035638.jpg"
+              src="PicsArt_11-26-08.35.02.jpg"
               alt="Dipity Prakasha AGARO Home Appliance Tech Collaboration"
               class="w-full h-full object-cover object-top hover:scale-105 transition duration-500"
             />
@@ -886,10 +840,9 @@
         <div class="space-y-2.5 sm:mt-6">
           <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-sand border border-espresso/10 shadow-md">
             <img
-              id="imgDining"
-              data-base="1000035639"
+              data-base="PicsArt_12-25-12.41.40"
               data-exts="jpg,JPG,jpeg,png,PNG"
-              src="1000035639.jpg"
+              src="PicsArt_12-25-12.41.40.jpg"
               alt="Dipity Prakasha Hospitality, Dining &amp; Celebration Content"
               class="w-full h-full object-cover object-center hover:scale-105 transition duration-500"
             />
@@ -909,7 +862,7 @@
         </h2>
 
         <p class="text-sm sm:text-base text-taupe leading-relaxed">
-          Now based in <strong class="text-espresso font-semibold">Boise, Idaho, United States</strong>, I create high-converting short-form video across fashion, beauty, home appliances, hospitality, and mobile apps—including recent US campaigns with the <strong class="text-espresso font-semibold">Revive App</strong> across TikTok and Instagram and a music release collaboration with Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong>.
+          Now based in <strong class="text-espresso font-semibold">Boise, Idaho, United States</strong>, I create high-converting short-form video across fashion, beauty, skincare, home appliances, hospitality, and mobile apps—including recent campaigns with the <strong class="text-espresso font-semibold">Revive App</strong>, <strong class="text-espresso font-semibold">BELORA Paris</strong>, <strong class="text-espresso font-semibold">Ura Skincare</strong>, and Canadian singer <strong class="text-espresso font-semibold">XTDadon</strong>.
         </p>
 
         <p class="text-sm sm:text-base text-taupe leading-relaxed">
@@ -1107,19 +1060,6 @@
     </div>
   </footer>
 
-  <!-- Full-Screen Analytics Lightbox Modal -->
-  <div id="lightboxModal" onclick="closeLightbox()" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div onclick="event.stopPropagation()" class="relative max-w-sm w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
-      <button type="button" onclick="closeLightbox()" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-espresso text-white flex items-center justify-center text-sm font-bold hover:bg-terracotta transition">
-        ✕
-      </button>
-      <img id="lightboxImg" src="" alt="Verified Analytics Screenshot" class="w-full max-h-[75vh] object-contain bg-cream" />
-      <div class="p-4 bg-white border-t border-espresso/10">
-        <p id="lightboxCaption" class="text-xs font-semibold text-espresso leading-relaxed"></p>
-      </div>
-    </div>
-  </div>
-
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-espresso text-white text-xs font-semibold shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
     Copied!
@@ -1166,20 +1106,6 @@
       });
     }
 
-    function openLightbox(src, caption) {
-      const modal = document.getElementById('lightboxModal');
-      document.getElementById('lightboxImg').src = src;
-      document.getElementById('lightboxCaption').textContent = caption;
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeLightbox() {
-      const modal = document.getElementById('lightboxModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
     function sendCampaignEmail(e) {
       e.preventDefault();
       const name = document.getElementById('senderName').value.trim();
@@ -1201,7 +1127,7 @@
       showToast('Opening email draft to itsdeepyg@gmail.com...');
     }
 
-    // Automatic case-insensitive & subfolder fallback for uploaded photos & analytics screenshots
+    // Automatic case-insensitive & subfolder fallback for uploaded photos
     function attachFallbackResolver(el) {
       const base = el.getAttribute('data-base');
       const exts = (el.getAttribute('data-exts') || '').split(',').filter(Boolean);
